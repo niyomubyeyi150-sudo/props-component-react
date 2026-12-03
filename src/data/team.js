@@ -31,4 +31,12 @@ export const team = [
     skills: ["Testing", "Git"],
     available: true,
   },
+  {
+  id: 5,
+  name: "Diane Mukamana",
+  role: "Full Stack Developer",
+  city: "Rubavu",
+  skills: ["React", "Node.js", "MongoDB"],
+  available: false,
+},
 ];
