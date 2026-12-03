@@ -10,19 +10,6 @@ Instead of writing separate JSX for every team member, you must create reusable 
 
 The main objective is to practice breaking a user interface into smaller components and understanding how data flows from a parent component to its children.
 
-## 2. What You Are Required to Build
-
-Your application must display:
-
-- A page heading: Meet Our Team.
-- The total number of team members.
-- The number of available team members.
-- A collection of team member cards.
-- Each member's name, role, city and skills.
-- An availability badge showing Available or Busy.
-- A View Profile button on every member card.
-
-You must add at least **five team members** to your application.
 
 ## 3. Project Requirements
 
@@ -71,13 +58,7 @@ Each member must have the following properties:
 | available | Availability status | true |
 | skills | Array of skills | ['React', 'CSS'] |
 
-**Important requirements:**
 
-- Every member must have a unique ID.
-- Use strings for names, roles and cities.
-- Use a boolean for availability.
-- Use an array for skills.
-- Keep all team information inside the data file rather than hard-coding it in individual cards.
 
 ### Part C: Build Reusable Components (20 Minutes)
 
